@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crossy Road 2D</title>
+    <link rel="icon" href="assets/img/logo.png"> 
+    <link rel="stylesheet" href="assets/css/index.css">
+</head> 
+<body>
+    <audio autoplay loop>
+        <source src="assets/sounds/bgm2.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="container">
+        <div class="inputForm game-panel">
+            <form action="">
+                <img class="logo-img" width="100px" src="assets/img/logo.png" alt="Logo Ayam">
+                <h2>Crossy Road 2D</h2>
+                
+                <div class="input-group">
+                    <label>SIAPAKAH NAMAMU?</label>
+                    <input type="text" id="usernameInput" placeholder="Ketik nama..." required>
+                </div>
+                
+                <button type="button" id="startButton" class="pixel-btn yellow-btn" onclick="startGame()">Start Game</button>
+            </form>
+        </div>
+
+        <div class="leaderboard game-panel">
+            <h2>🏆 Leaderboard</h2>
+            <div class="table-wrapper">
+                <table id="leaderboardTable">
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Username</th>
+                            <th>Score</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+            <button id="clearLeaderboardButton" class="pixel-btn red-btn" onclick="clearLeaderboard()">Clear Leaderboard</button>
+        </div>
+    </div>
+
+    <div class="caraMain game-panel">
+        <h3>🎮 Cara Main</h3>
+        <ul>
+            <li>Gunakan tombol <strong>WASD</strong> atau <strong>Panah</strong> untuk bergerak.</li>
+            <li>Ambil <strong>Jagung</strong> 🌽 untuk memperlambat mobil.</li>
+            <li>Hindari kendaraan dan rintangan air.</li>
+            <li>Raih skor tertinggi!</li>
+        </ul>
+    </div>
+
+    <script src="assets/script/index.js"></script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crossy Road 2D - Play</title>
+    <link rel="icon" href="assets/img/logo.png">
+    <link rel="stylesheet" href="assets/css/game.css">
+</head>
+<body>
+    <audio id="gameMusic" autoplay loop>
+        <source src="assets/sounds/bgm3.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="main-wrapper">
+        
+        <div class="hud-header">
+            <div class="score-board">
+                <span>SKOR:</span>
+                <span id="score" class="score-value">0</span>
+            </div>
+            
+            <div class="nav-controls">
+                <button id="muteButton" class="icon-btn tooltip" data-tip="Mute Musik">
+                    🔊
+                </button>
+                <button id="backButton" class="icon-btn red-btn tooltip" data-tip="Keluar">
+                    🏠
+                </button>
+            </div>
+        </div>
+
+        <div id="gameContainer" class="game-container">
+            <canvas id="gameCanvas" width="1350" height="800"></canvas>
+        </div>
+
+        <div class="instructions">
+            <div class="key-group">
+                <span class="key-badge">W</span>
+                <div class="row">
+                    <span class="key-badge">A</span>
+                    <span class="key-badge">S</span>
+                    <span class="key-badge">D</span>
+                </div>
+            </div>
+            <span class="text">atau</span>
+            <div class="key-group">
+                <span class="key-badge">↑</span>
+                <div class="row">
+                    <span class="key-badge">←</span>
+                    <span class="key-badge">↓</span>
+                    <span class="key-badge">→</span>
+                </div>
+            </div>
+            <span class="text">untuk Bergerak</span>
+        </div>
+
+        <div id="confirmExit">
+            <div class="confirm-box">
+                <p>Apakah Anda yakin ingin keluar? Skor Anda tidak akan disimpan.</p>
+                <div class="button-group">
+                    <button id="cancelExitButton" class="pixel-btn yellow-btn">Batal</button>
+                    <button id="confirmExitButton" class="pixel-btn red-btn">Keluar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/script/game.js"></script>
+</body>
+</html>
